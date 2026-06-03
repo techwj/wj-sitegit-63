@@ -1,0 +1,59 @@
+{
+  "siteId": "travel-app-recommendations",
+  "generatedAt": "2026-06-02T19:22:25.914898",
+  "categories": [
+    "beginner-travel-app-recommendations",
+    "advanced-travel-app-recommendations",
+    "tips-travel-app-recommendations",
+    "history-travel-app-recommendations",
+    "trending-travel-app-recommendations",
+    "tutorials-travel-app-recommendations"
+  ],
+  "categoryData": [
+    {
+      "category_slug": "beginner-travel-app-recommendations",
+      "category_name": "Beginner Travel App Recommendations"
+    },
+    {
+      "category_slug": "advanced-travel-app-recommendations",
+      "category_name": "Advanced Travel App Recommendations"
+    },
+    {
+      "category_slug": "tips-travel-app-recommendations",
+      "category_name": "Travel App Recommendations Tips"
+    },
+    {
+      "category_slug": "history-travel-app-recommendations",
+      "category_name": "Travel App Recommendations History"
+    },
+    {
+      "category_slug": "trending-travel-app-recommendations",
+      "category_name": "Trending Travel App Recommendations"
+    },
+    {
+      "category_slug": "tutorials-travel-app-recommendations",
+      "category_name": "Travel App Recommendations Tutorials"
+    }
+  ],
+  "articleCount": 60,
+  "design": {
+    "site_id": "travel-app-recommendations",
+    "color_scheme": {
+      "name": "Purple Dream",
+      "primary": "#6b21a8",
+      "secondary": "#a855f7",
+      "accent": "#d8b4fe",
+      "background": "#faf5ff",
+      "text": "#581c87",
+      "light": "#f3e8ff"
+    },
+    "font": {
+      "family": "'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif",
+      "heading": "'Segoe UI'",
+      "body": "Roboto"
+    },
+    "layout": "sidebar",
+    "site_title": "Travel App Recommendations Central",
+    "articles_per_row": 3
+  }
+}

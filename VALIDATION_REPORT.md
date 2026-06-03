@@ -1,0 +1,88 @@
+# Validation Report - travel-app-recommendations
+
+Generated: 2026-06-02T19:22:25.914718
+
+## Passed
+
+- ✓ Required file exists: privacy.html
+- ✓ Required file exists: cookie-policy.html
+- ✓ Required file exists: terms.html
+- ✓ Required file exists: ad-policy.html
+- ✓ Required file exists: contact.html
+- ✓ Required file exists: about.html
+- ✓ Required file exists: dmca.html
+- ✓ Required file exists: accessibility.html
+- ✓ Suggested file exists: data-request.html
+- ✓ Suggested file exists: do-not-sell.html
+- ✓ Suggested file exists: third-party-disclosure.html
+- ✓ Suggested file exists: disclaimer.html
+- ✓ Suggested file exists: external-link-policy.html
+- ✓ Suggested file exists: content-policy.html
+- ✓ Suggested file exists: security-policy.html
+- ✓ Suggested file exists: children-privacy.html
+- ✓ Suggested file exists: refund-policy.html
+- ✓ Suggested file exists: faq.html
+- ✓ Suggested file exists: press-kit.html
+- ✓ Suggested file exists: feedback.html
+- ✓ Suggested file exists: code-of-conduct.html
+- ✓ Article word count OK: The Ultimate Guide to Beginner Travel App Recommendations
+- ✓ Article word count OK: Beginner Travel App Recommendations: Everything You Need to Know
+- ✓ Article word count OK: Understanding Beginner Travel App Recommendations
+- ✓ Article word count OK: Beginner Travel App Recommendations Tips and Best Practices
+- ✓ Article word count OK: The History of Beginner Travel App Recommendations
+- ✓ Article word count OK: Beginner Travel App Recommendations in 2026: Current Trends
+- ✓ Article word count OK: Future of Beginner Travel App Recommendations
+- ✓ Article word count OK: Common Mistakes in Beginner Travel App Recommendations
+- ✓ Article word count OK: Beginner Travel App Recommendations for Beginners
+- ✓ Article word count OK: Advanced Beginner Travel App Recommendations Techniques
+- ✓ Article word count OK: The Ultimate Guide to Advanced Travel App Recommendations
+- ✓ Article word count OK: Advanced Travel App Recommendations: Everything You Need to Know
+- ✓ Article word count OK: Understanding Advanced Travel App Recommendations
+- ✓ Article word count OK: Advanced Travel App Recommendations Tips and Best Practices
+- ✓ Article word count OK: The History of Advanced Travel App Recommendations
+- ✓ Article word count OK: Advanced Travel App Recommendations in 2026: Current Trends
+- ✓ Article word count OK: Future of Advanced Travel App Recommendations
+- ✓ Article word count OK: Common Mistakes in Advanced Travel App Recommendations
+- ✓ Article word count OK: Advanced Travel App Recommendations for Beginners
+- ✓ Article word count OK: Advanced Advanced Travel App Recommendations Techniques
+- ✓ Article word count OK: The Ultimate Guide to Travel App Recommendations Tips
+- ✓ Article word count OK: Travel App Recommendations Tips: Everything You Need to Know
+- ✓ Article word count OK: Understanding Travel App Recommendations Tips
+- ✓ Article word count OK: Travel App Recommendations Tips Tips and Best Practices
+- ✓ Article word count OK: The History of Travel App Recommendations Tips
+- ✓ Article word count OK: Travel App Recommendations Tips in 2026: Current Trends
+- ✓ Article word count OK: Future of Travel App Recommendations Tips
+- ✓ Article word count OK: Common Mistakes in Travel App Recommendations Tips
+- ✓ Article word count OK: Travel App Recommendations Tips for Beginners
+- ✓ Article word count OK: Advanced Travel App Recommendations Tips Techniques
+- ✓ Article word count OK: The Ultimate Guide to Travel App Recommendations History
+- ✓ Article word count OK: Travel App Recommendations History: Everything You Need to Know
+- ✓ Article word count OK: Understanding Travel App Recommendations History
+- ✓ Article word count OK: Travel App Recommendations History Tips and Best Practices
+- ✓ Article word count OK: The History of Travel App Recommendations History
+- ✓ Article word count OK: Travel App Recommendations History in 2026: Current Trends
+- ✓ Article word count OK: Future of Travel App Recommendations History
+- ✓ Article word count OK: Common Mistakes in Travel App Recommendations History
+- ✓ Article word count OK: Travel App Recommendations History for Beginners
+- ✓ Article word count OK: Advanced Travel App Recommendations History Techniques
+- ✓ Article word count OK: The Ultimate Guide to Trending Travel App Recommendations
+- ✓ Article word count OK: Trending Travel App Recommendations: Everything You Need to Know
+- ✓ Article word count OK: Understanding Trending Travel App Recommendations
+- ✓ Article word count OK: Trending Travel App Recommendations Tips and Best Practices
+- ✓ Article word count OK: The History of Trending Travel App Recommendations
+- ✓ Article word count OK: Trending Travel App Recommendations in 2026: Current Trends
+- ✓ Article word count OK: Future of Trending Travel App Recommendations
+- ✓ Article word count OK: Common Mistakes in Trending Travel App Recommendations
+- ✓ Article word count OK: Trending Travel App Recommendations for Beginners
+- ✓ Article word count OK: Advanced Trending Travel App Recommendations Techniques
+- ✓ Article word count OK: The Ultimate Guide to Travel App Recommendations Tutorials
+- ✓ Article word count OK: Travel App Recommendations Tutorials: Everything You Need to Know
+- ✓ Article word count OK: Understanding Travel App Recommendations Tutorials
+- ✓ Article word count OK: Travel App Recommendations Tutorials Tips and Best Practices
+- ✓ Article word count OK: The History of Travel App Recommendations Tutorials
+- ✓ Article word count OK: Travel App Recommendations Tutorials in 2026: Current Trends
+- ✓ Article word count OK: Future of Travel App Recommendations Tutorials
+- ✓ Article word count OK: Common Mistakes in Travel App Recommendations Tutorials
+- ✓ Article word count OK: Travel App Recommendations Tutorials for Beginners
+- ✓ Article word count OK: Advanced Travel App Recommendations Tutorials Techniques
+- ✓ Ad configuration validated
